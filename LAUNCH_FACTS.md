@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-weather-jetstream-2026
-- **Zenodo DOI:** *(pending Zenodo minting; will be populated immediately upon DOI verification)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25164820 (Concept DOI: `10.5281/zenodo.25164819`; Record: https://zenodo.org/records/25164820)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1 `VERDICT: ACCEPT`) performed by AI agents; numbers reproduced to `<= 1e-12` from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R1 **`VERDICT: ACCEPT`** (`10/10` pytest passed, fresh-clone exact-match `<= 1e-12`, 4× step-size convergence `< 0.01%`, independent ECEF range-rate BFO check `< 5e-6 Hz` — see [`REFEREE_R1.md`](REFEREE_R1.md)).

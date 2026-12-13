@@ -1,5 +1,7 @@
 # MH370 Atmospheric Reanalysis & 7th-Arc Wind-Sensitivity Study (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164820.svg)](https://doi.org/10.5281/zenodo.25164820)
+
 > **Policy Notice:** This archival open-science repository is under a **social embargo** (no X/social media promotion or external outreach). See [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
 
 A blind, pre-registered, three-model atmospheric reanalysis and flight-track wind-sensitivity study of the **March 8, 2014 (`00:19 UTC`)** Southern Indian Ocean corridor (`25°S–40°S`) for Malaysia Airlines Flight 370 (MH370), combining **NCEP-R1/R2 upper-air reanalyses (`100–500 hPa`)**, **Open-Meteo 1-hourly ERA5 (`100 m` & MSLP)**, **`2,500` pre-2014 climatology null controls**, and **`2,500` synthetic flight-track perturbations**.
@@ -135,3 +137,20 @@ python -m src.unblind_march8
 ## License
 
 Released under [CC-BY-4.0](LICENSE).
+
+---
+
+## Citation
+
+```bibtex
+@software{pinho_2026_mh370_weather_jetstream,
+  author       = {Pinho, Ricardo},
+  title        = {{Blind Clean-Room Atmospheric Reanalysis & 7th-Arc Wind-Sensitivity Study for MH370 (March 8, 2014 Southern Indian Ocean)}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25164820},
+  url          = {https://doi.org/10.5281/zenodo.25164820}
+}
+```
