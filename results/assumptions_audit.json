@@ -1,0 +1,40 @@
+{
+  "subgrid_gravity_wave_averaging_N2000": {
+    "turbulence_10km": {
+      "L_c_km": 10.0,
+      "pointwise_sigma_ms": 5.0,
+      "path_avg_empirical_std_ms": 0.3576244410161797,
+      "path_avg_analytical_std_ms": 0.309788532568981,
+      "attenuation_factor": 0.07152488820323594
+    },
+    "gravity_wave_100km": {
+      "L_c_km": 100.0,
+      "pointwise_sigma_ms": 5.0,
+      "path_avg_empirical_std_ms": 1.0066544328582165,
+      "path_avg_analytical_std_ms": 0.9711062440732766,
+      "attenuation_factor": 0.2013308865716433
+    },
+    "mesoscale_500km": {
+      "L_c_km": 500.0,
+      "pointwise_sigma_ms": 5.0,
+      "path_avg_empirical_std_ms": 2.0325208124287486,
+      "path_avg_analytical_std_ms": 2.084569084836013,
+      "attenuation_factor": 0.4065041624857497
+    },
+    "synoptic_2000km": {
+      "L_c_km": 2000.0,
+      "pointwise_sigma_ms": 5.0,
+      "path_avg_empirical_std_ms": 3.5533207485424345,
+      "path_avg_analytical_std_ms": 3.5190453694483965,
+      "attenuation_factor": 0.7106641497084869
+    }
+  },
+  "travelling_jet_streak_6hr_counterexample": {
+    "jet_streak_amp_ms": 15.0,
+    "phase_speed_ms": 22.0,
+    "half_width_km": 600.0,
+    "u_true_at_3h_ms": 15.0,
+    "u_6h_linear_at_3h_ms": 12.82292008250738,
+    "midpoint_clipping_error_ms": -2.1770799174926196
+  }
+}
